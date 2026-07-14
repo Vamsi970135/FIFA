@@ -1,0 +1,6 @@
+{
+  "name": "FIFA 2026 Stadium Operations & Fan Hub",
+  "description": "GenAI-powered terminal for FIFA World Cup 2026 stadium operations, real-time fan flow optimization, incident reporting, and public transit integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
